@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# Bot Data - GitHub එකට යන්න එපා
+downloads/
+watchlist.json
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.log
+
+# Secrets - මේක අනිවාර්යයි, යැව්වොත් Token හොරකම් වෙනවා
+.env
+.env.local
+config.json
+*.token
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
